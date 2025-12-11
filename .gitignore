@@ -181,9 +181,9 @@ cython_debug/
 .cursorindexingignore
 
 # Others
-.vs/                     # Visual Studio IDE files
 Venv/                   # Virtual environment (local only)
 __pycache__/            # Python cache
 *.pyc                   # Compiled Python files
-analysis.pyproj         # IDE-specific (optional - keep if needed for team)
-analysis.sln            # IDE-specific (optional)s
+analysis.pyproj
+analysis.sln
+/.vs
